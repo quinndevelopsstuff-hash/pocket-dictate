@@ -12,6 +12,7 @@ struct ContentView: View {
     @State private var cleaned = ""
     @State private var message: String?
     @State private var working = false
+    @State private var recorder = Recorder()
 
     var body: some View {
         NavigationStack {
@@ -21,8 +22,17 @@ struct ContentView: View {
                         .lineLimit(3...10)
                 }
                 Section {
+                    Button(recorder.isRecording ? "Stop and clean up" : "Record",
+                           systemImage: recorder.isRecording ? "stop.circle.fill" : "mic.circle.fill") {
+                        toggleRecording()
+                    }
+                    .font(.title2)
+                    .tint(recorder.isRecording ? .red : .accentColor)
+                    .disabled(working)
+                }
+                Section {
                     Button(working ? "Cleaning…" : "Clean it up") { run() }
-                        .disabled(working || raw.isEmpty)
+                        .disabled(working || raw.isEmpty || recorder.isRecording)
                 }
                 if !cleaned.isEmpty {
                     Section("Cleaned") {
@@ -35,6 +45,32 @@ struct ContentView: View {
                 }
             }
             .navigationTitle("Dictate")
+            .onChange(of: recorder.transcript) { _, text in
+                if !text.isEmpty { raw = text }
+            }
+        }
+    }
+
+    private func toggleRecording() {
+        message = nil
+        if recorder.isRecording {
+            working = true
+            Task {
+                let text = await recorder.stop()
+                working = false
+                if text.isEmpty {
+                    message = recorder.problem ?? "I didn't hear anything."
+                } else {
+                    raw = text
+                    run()
+                }
+            }
+        } else {
+            cleaned = ""
+            Task {
+                do { try await recorder.start() }
+                catch { message = error.localizedDescription }
+            }
         }
     }
 

@@ -13,6 +13,8 @@ targets:
       properties:
         CFBundleDisplayName: Dictate
         UILaunchScreen: {}
+        NSMicrophoneUsageDescription: Records your voice so it can be turned into text.
+        NSSpeechRecognitionUsageDescription: Turns your recording into text on this iPhone.
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.quinnk.pocketdictate
