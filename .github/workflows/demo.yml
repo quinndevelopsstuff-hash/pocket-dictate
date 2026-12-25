@@ -1,0 +1,37 @@
+name: Demo video
+on:
+  push:
+    branches: [demo-video]
+permissions:
+  contents: write
+jobs:
+  film:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen && xcodegen generate && mkdir out
+      - name: Film the app
+        run: |
+          set -x
+          xcodebuild -version
+          ID=$(xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices']
+          c=[(k,x['name'],x['udid']) for k,v in d.items() if 'iOS' in k for x in v if x['name'].startswith('iPhone') and 'Pro' in x['name'] and 'Max' not in x['name']]
+          c.sort(key=lambda t:([int(n) for n in t[0].split('iOS-')[1].split('-')],t[1])); print(c[-1][2])")
+          xcrun simctl boot $ID; xcrun simctl bootstatus $ID -b
+          xcrun simctl status_bar $ID override --time 9:41 --batteryState charged --batteryLevel 100
+          xcodebuild build-for-testing -project PocketDictate.xcodeproj -scheme Demo -destination "id=$ID" -derivedDataPath dd CODE_SIGNING_ALLOWED=NO > out/build.log 2>&1
+          xcrun simctl io $ID recordVideo --codec h264 --force out/demo.mp4 &
+          REC=$!
+          xcodebuild test-without-building -project PocketDictate.xcodeproj -scheme Demo -destination "id=$ID" -derivedDataPath dd -parallel-testing-enabled NO > out/test.log 2>&1 || true
+          kill -INT $REC; wait $REC || true
+          ls -la out
+      - name: Publish to demo-output branch
+        if: always()
+        run: |
+          tail -c 200000 out/build.log > out/b && mv out/b out/build.log
+          cd out && git init -q -b demo-output && git add -A
+          git -c user.name=demo -c user.email=demo@users.noreply.github.com commit -qm "Demo recording"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" demo-output

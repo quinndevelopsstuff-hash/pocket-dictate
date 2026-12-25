@@ -22,3 +22,22 @@ targets:
         CURRENT_PROJECT_VERSION: "1"
         TARGETED_DEVICE_FAMILY: "1"
         SWIFT_VERSION: "5.0"
+  DemoTests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [DemoTests]
+    dependencies:
+      - target: PocketDictate
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.quinnk.pocketdictate.demotests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+schemes:
+  Demo:
+    build:
+      targets:
+        PocketDictate: all
+        DemoTests: [test]
+    test:
+      targets: [DemoTests]
