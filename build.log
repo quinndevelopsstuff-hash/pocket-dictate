@@ -1,0 +1,588 @@
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project PocketDictate.xcodeproj -scheme Demo -destination id=8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F -derivedDataPath dd CODE_SIGNING_ALLOWED=NO
+
+Build settings from command line:
+    CODE_SIGNING_ALLOWED = NO
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F, OS:26.5, name:iPhone 17 Pro }
+{ platform:iOS Simulator, arch:x86_64, id:8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F, OS:26.5, name:iPhone 17 Pro }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'DemoTests' in project 'PocketDictate'
+        ➜ Explicit dependency on target 'PocketDictate' in project 'PocketDictate'
+    Target 'PocketDictate' in project 'PocketDictate' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 1e8d303a65582c611ba0dc11557d640a
+Build description path: /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/XCBuildData/1e8d303a65582c611ba0dc11557d640a.xcbuilddata
+ClangStatCache /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk /Users/runner/work/pocket-dictate/pocket-dictate/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+    cd /Users/runner/work/pocket-dictate/pocket-dictate/PocketDictate.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /Users/runner/work/pocket-dictate/pocket-dictate/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache
+
+CreateBuildDirectory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products
+    cd /Users/runner/work/pocket-dictate/pocket-dictate/PocketDictate.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products
+
+CreateBuildDirectory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex
+    cd /Users/runner/work/pocket-dictate/pocket-dictate/PocketDictate.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex
+
+CreateBuildDirectory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator
+    cd /Users/runner/work/pocket-dictate/pocket-dictate/PocketDictate.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate-1035fdccc7511ad783d38523120b1994-VFS-iphonesimulator/all-product-headers.yaml
+    cd /Users/runner/work/pocket-dictate/pocket-dictate/PocketDictate.xcodeproj
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate-1035fdccc7511ad783d38523120b1994-VFS-iphonesimulator/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+    cd /Users/runner/work/pocket-dictate/pocket-dictate/PocketDictate.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+    cd /Users/runner/work/pocket-dictate/pocket-dictate/PocketDictate.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+CreateBuildDirectory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+    cd /Users/runner/work/pocket-dictate/pocket-dictate/PocketDictate.xcodeproj
+    builtin-create-build-directory /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate.hmap (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/empty-DemoTests.plist (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/empty-DemoTests.plist
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate.DependencyStaticMetadataFileList (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate.DependencyMetadataFileList (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-project-headers.hmap (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-own-target-headers.hmap (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-generated-files.hmap (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-all-target-headers.hmap (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-all-non-framework-target-headers.hmap (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-DebugDylibPath-normal-arm64.txt (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-DebugDylibPath-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-DebugDylibInstallName-normal-arm64.txt (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-DebugDylibInstallName-normal-arm64.txt
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate_const_extract_protocols.json (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.SwiftFileList (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.SwiftConstValuesFileList (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.LinkFileList (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-OutputFileMap.json (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/ProductTypeInfoPlistAdditions.plist (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/ProductTypeInfoPlistAdditions.plist
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests_const_extract_protocols.json (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.SwiftFileList (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.SwiftConstValuesFileList (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.LinkFileList (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-OutputFileMap.json (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests.hmap (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests.DependencyStaticMetadataFileList (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests.DependencyMetadataFileList (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-project-headers.hmap (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-own-target-headers.hmap (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-generated-files.hmap (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-all-target-headers.hmap (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-all-non-framework-target-headers.hmap (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    write-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-all-non-framework-target-headers.hmap
+
+MkDir /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /bin/mkdir -p /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app
+
+MkDir /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /bin/mkdir -p /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest
+
+Ld /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/__preview.dylib normal (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -F/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -install_name @rpath/PocketDictate.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate_dependency_info.dat -o /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/__preview.dylib
+
+ProcessInfoPlistFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/Info.plist /Users/runner/work/pocket-dictate/pocket-dictate/App/Info.plist (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-infoPlistUtility /Users/runner/work/pocket-dictate/pocket-dictate/App/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -o /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/Info.plist
+
+SwiftDriver PocketDictate normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PocketDictate -Onone @/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-generated-files.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-own-target-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-project-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-Swift.h -working-directory /Users/runner/work/pocket-dictate/pocket-dictate -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/ptrauth-D8X9BPLWX8P35ANIDMCATXDFE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/SwiftShims-1PVAV39CK4PEYJWMVEFR8877Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_stdbool-8MQD4YUVO5MRKP21O5ZR18U6Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_AvailabilityInternal-AHZVRKX2087QJ62841R0FQWDS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_float-58RFP0HF72SXW43QYYTXW4OLY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_stddef-DWVF6K47Z1EOK8EJI5NQN7BVL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_stdarg-5DVMLF62Z9MYHHW9N7BN0UE4E.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/DeveloperToolsSupport-9P81F0B95CPLDS51PIKBG2L0R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/ptrcheck-DN5ONX730LCLW87IJRFASRQXQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_SwiftConcurrencyShims-D35DO74XHI4KT60DK4MV0YU7W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_DarwinFoundation1-1UZJ65F0BOH1X77CUXV5QPN7R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_limits-CGDCKYV3VBOY9SU5GB5CMPSM4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_DarwinFoundation2-DU4X9S9PAT9AOH8MN8CX5FVTV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/sys_types-3P8NFRQVQSEU91OMQU7VBVK06.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_stdint-1DR3T8MPLK3TWC9GT98I0TVDE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_tgmath-E0A99UKVSQM5VAC6LH2ITQXYO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_DarwinFoundation3-8FOTDLZ81UB3VBUGXFXDR7TRW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_intrinsics-AHBMYVXHU0GP4F5SBW4FOC6TF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_stdatomic-ATGB3RPLG8C61AEVV6RSK4OC3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/_Builtin_inttypes-AEZCICPNIXRHENVCGTS38CD39.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Darwin-E1FS1ZNKMNVM37UCJUDU4Q1F2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/simd-4H15PHCKEIAIJK3QINHRQ8TIW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/MachO-3FF62X9NQAYTMBCQ263OMCCAZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/ObjectiveC-89HX9821PTOGJ21F5HXKPQA6X.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/os_object-9EGP6Z8YZHYV0A1P01UWUUPXJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Spatial-6C4IVLLBEEEZAB85QZR1OJMXJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/os_workgroup-9UI0YPD06AD1XBURHPMJ8QKXI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Dispatch-5O20IZYME3BFMVLCD7N347YGP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/XPC-EQRJGSVV0VW3HO8N2Z6PUTTJU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/dnssd-6Q1Y9CMCL6ZS99YG9MV48KQOI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreFoundation-1XFUFD6O6WMSRSD6Z8TZC3PHY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/os-EHUQSMNI62HQLZ1TF9DI5JUHM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Security-CPY2HXII57SQ9DS0IYACYR01.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreGraphics-EKGG9EI2SUXXQOYFIQQU1G8MV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CFNetwork-1QEA1WVI7T3FVEAXF4XEY6AZZ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreAudioTypes-482JYDKHHHEVZV61E78PHZDWL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/ImageIO-CQ914KUFVJ6O1XS3O2E4JGYFX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreText-9VDSICSAVRRM4GGQ8PV4PH7OA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Foundation-4WUB610LDHQXFW3UUAWE5F0ZE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreAudio-6IFZ4J1Q0RWMK82ACIMRA3E87.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/DataDetection-5PXBKE8VA063BX9BSZOR88CTJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Symbols-1F8ZOVW43W7B41TYN1JICZUWT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/OSLog-7PGPQGCPPILH4PMR35S1T6EPV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/IOSurface-7DQJMYBJFWE5M9LB34ZNI5J3S.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreTransferable-3675JRW5YWFXNKW4WL84K5E24.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/UIUtilities-6O7FOO41OCCATL9YMN1AVDC1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/OpenGLES-BIFDQI3JAFRBM0SBRQD489KBQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/UserNotifications-4HF1EI9F6VA4ZJWVXR9125DQW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Accessibility-B4PZ0VE7MFFFAKGQ039L3Z369.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Metal-8DSJ732QUXSCZY6U1GPI3NQWW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/UniformTypeIdentifiers-ALV9MHLYROHG1LKR7TIKH9B4W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreData-EB777RR85WQD1ZBWNBAT48BEX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Network-27NZLT6VGBQY2RIWPYWMD1FYL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreMIDI-3JGX2DR03IVBZ08FU3QWMNNBX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/FileProvider-BZI23D29QM7RH6NXBNW6O27Z8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreVideo-F5G3ZE546EVX29CG1SABHU8FQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/AVRouting-1SFREVLZBLRQ8GD5UOS2GOVL4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/AudioToolbox-C19PWI6DEFZOXZKATG9LAR2X6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/QuartzCore-4L53OS50PL7EQC80XT042IOF8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreImage-7FVBM89GLO38627XJ97WTKEOW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/CoreMedia-5W92O4WULC5S0MYJNMKT8CD4Z.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/SwiftUICore-8GB3TRSMJBXK0WY8M1MHONB8.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/UIKit-BWN0771QKIWLS7LCC66EJ7BVN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/AVFAudio-I8L76P1Q7HGH6DU1TF6IK37O.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/MediaToolbox-64T20O9SCYSGEJL1G2GD88BF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/AVFoundation-89VH921Y6E5RE9EQOCNOYPGU9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Speech-D20QDUAJSBSBP7UZF6XZSY5EX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/SwiftUI-8TKG51JDMR5JOKPVKHUNCMA60.pcm
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ PocketDictate (in target 'PocketDictate' from project 'PocketDictate')
+
+EmitSwiftModule normal arm64 (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    
+
+SwiftCompile normal arm64 Compiling\ PocketDictateApp.swift /Users/runner/work/pocket-dictate/pocket-dictate/App/PocketDictateApp.swift (in target 'PocketDictate' from project 'PocketDictate')
+SwiftCompile normal arm64 /Users/runner/work/pocket-dictate/pocket-dictate/App/PocketDictateApp.swift (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    
+
+SwiftCompile normal arm64 Compiling\ Recorder.swift /Users/runner/work/pocket-dictate/pocket-dictate/App/Recorder.swift (in target 'PocketDictate' from project 'PocketDictate')
+
+SwiftCompile normal arm64 /Users/runner/work/pocket-dictate/pocket-dictate/App/Recorder.swift (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    
+
+SwiftCompile normal arm64 Compiling\ Cleaner.swift /Users/runner/work/pocket-dictate/pocket-dictate/App/Cleaner.swift (in target 'PocketDictate' from project 'PocketDictate')
+
+SwiftCompile normal arm64 /Users/runner/work/pocket-dictate/pocket-dictate/App/Cleaner.swift (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for PocketDictate (in target 'PocketDictate' from project 'PocketDictate')
+
+SwiftDriver\ Compilation\ Requirements PocketDictate normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PocketDictate -Onone @/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-generated-files.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-own-target-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-project-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-Swift.h -working-directory /Users/runner/work/pocket-dictate/pocket-dictate -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Cleaner.swift (in target 'PocketDictate' from project 'PocketDictate')
+
+SwiftMergeGeneratedHeaders /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources/PocketDictate-Swift.h /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-Swift.h (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-Swift.h -o /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources/PocketDictate-Swift.h
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftmodule (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftmodule /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftdoc (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftdoc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.abi.json (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.abi.json /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftsourceinfo (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftsourceinfo /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver DemoTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-SwiftDriver -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DemoTests -Onone @/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-generated-files.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-own-target-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-project-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-Swift.h -working-directory /Users/runner/work/pocket-dictate/pocket-dictate -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling Recorder.swift (in target 'PocketDictate' from project 'PocketDictate')
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-A9R8GF4F19BZ8O2B1K6F958T1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-1YL34O99Y89OVIH71WR99AVCN.pcm
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCUIAutomation-1Y0UNV1IHOAL8.swiftmodule
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/XCTest-2NDOFPRLNM61G.swiftmodule
+
+SwiftDriverJobDiscovery normal arm64 Compiling PocketDictateApp.swift (in target 'PocketDictate' from project 'PocketDictate')
+
+SwiftDriver\ Compilation PocketDictate normal arm64 com.apple.xcode.tools.swift.compiler (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name PocketDictate -Onone @/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -F /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-generated-files.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-own-target-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-project-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-Swift.h -working-directory /Users/runner/work/pocket-dictate/pocket-dictate -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PocketDictate.debug.dylib normal (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.0-simulator -dynamiclib -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -F/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -filelist /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.LinkFileList -install_name @rpath/PocketDictate.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.swiftmodule @/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate-linker-args.resp -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PocketDictate.debug.dylib
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ DemoTests (in target 'DemoTests' from project 'PocketDictate')
+
+SwiftCompile normal arm64 /Users/runner/work/pocket-dictate/pocket-dictate/DemoTests/DemoTests.swift (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    
+
+SwiftCompile normal arm64 Compiling\ DemoTests.swift /Users/runner/work/pocket-dictate/pocket-dictate/DemoTests/DemoTests.swift (in target 'DemoTests' from project 'PocketDictate')
+
+SwiftCompile normal arm64 /Users/runner/work/pocket-dictate/pocket-dictate/DemoTests/DemoTests.swift (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for DemoTests (in target 'DemoTests' from project 'PocketDictate')
+
+SwiftDriver\ Compilation\ Requirements DemoTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DemoTests -Onone @/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-generated-files.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-own-target-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-project-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-Swift.h -working-directory /Users/runner/work/pocket-dictate/pocket-dictate -experimental-emit-module-separately -disable-cmo
+
+SwiftMergeGeneratedHeaders /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources/DemoTests-Swift.h /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-Swift.h (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-swiftHeaderTool -arch arm64 /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-Swift.h -o /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources/DemoTests-Swift.h
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftmodule (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftmodule /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftdoc (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftdoc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests.swiftmodule/arm64-apple-ios-simulator.abi.json /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.abi.json (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.abi.json /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftsourceinfo (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftsourceinfo /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal arm64 Compiling DemoTests.swift (in target 'DemoTests' from project 'PocketDictate')
+
+SwiftDriver\ Compilation DemoTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-Swift-Compilation -- /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name DemoTests -Onone @/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.SwiftFileList -DDEBUG -module-alias Testing\=_Testing_Unavailable -plugin-path /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -target arm64-apple-ios26.0-simulator -g -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -Xfrontend -serialize-debugging-options -enable-testing -index-store-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -parse-as-library -c -j3 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-688ef53f1462e2c8f657fdc38a81448ff45c64a1807a658693f2a61704f17a36.sdkstatcache -output-file-map /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -sdk-module-cache-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-generated-files.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-own-target-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests-project-headers.hmap -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-Swift.h -working-directory /Users/runner/work/pocket-dictate/pocket-dictate -experimental-emit-module-separately -disable-cmo
+
+ConstructStubExecutorLinkFileList /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-ExecutorLinkFileList-normal-arm64.txt (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    construct-stub-executor-link-file-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PocketDictate.debug.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'PocketDictate' from project 'PocketDictate')
+
+Ld /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PocketDictate normal (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.0-simulator -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -F/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate-ExecutorLinkFileList-normal-arm64.txt /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PocketDictate.debug.dylib -o /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PocketDictate
+
+ExtractAppIntentsMetadata (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.i6n7Im/Metal.xctoolchain --module-name PocketDictate --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 26.0 --bundle-identifier com.quinnk.pocketdictate --output /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app --target-triple arm64-apple-ios26.0-simulator --binary-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PocketDictate --dependency-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate_dependency_info.dat --stringsdata-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.SwiftFileList --metadata-file-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/Objects-normal/arm64/PocketDictate.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 07:28:11.784 appintentsmetadataprocessor[4316:17793] Starting appintentsmetadataprocessor export
+2026-12-25 07:28:11.794 appintentsmetadataprocessor[4316:17793] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PocketDictate.debug.dylib --scan-folder /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/Frameworks --scan-folder /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/PlugIns --scan-folder /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/SystemExtensions --scan-folder /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.i6n7Im/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/Info.plist --temp-dir-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/ssu --bundle-id com.quinnk.pocketdictate --product-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app --extracted-metadata-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/Metadata.appintents --metadata-file-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/PocketDictate.build/PocketDictate.DependencyMetadataFileList --source-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app/Info.plist --archive-ssu-assets
+2026-12-25 07:28:11.949 appintentsnltrainingprocessor[4318:17809] Parsing options for appintentsnltrainingprocessor
+2026-12-25 07:28:11.951 appintentsnltrainingprocessor[4318:17809] Starting AppIntents SSU YAML Generation
+2026-12-25 07:28:12.074 appintentsnltrainingprocessor[4318:17809] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-RegisterExecutionPolicyException /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app
+
+Validate /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-validationUtility /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app (in target 'PocketDictate' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /usr/bin/touch -c /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/PocketDictate.app
+
+ProcessInfoPlistFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/Info.plist /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/empty-DemoTests.plist (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-infoPlistUtility /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/empty-DemoTests.plist -producttype com.apple.product-type.bundle.ui-testing -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/ProductTypeInfoPlistAdditions.plist -o /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/Info.plist
+
+Ld /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/DemoTests normal (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.0-simulator -bundle -isysroot /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -O0 -L/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -L/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk/Developer/Library/Frameworks -filelist /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.swiftmodule @/Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests-linker-args.resp -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport -o /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/DemoTests
+
+ExtractAppIntentsMetadata (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.i6n7Im/Metal.xctoolchain --module-name DemoTests --sdk-root /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk --xcode-version 17F113 --platform-family iOS --deployment-target 26.0 --bundle-identifier com.quinnk.pocketdictate.demotests --output /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest --target-triple arm64-apple-ios26.0-simulator --binary-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/DemoTests --dependency-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests_dependency_info.dat --stringsdata-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.SwiftFileList --metadata-file-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests.DependencyMetadataFileList --static-metadata-file-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests.DependencyStaticMetadataFileList --swift-const-vals-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/Objects-normal/arm64/DemoTests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2026-12-25 07:28:12.951 appintentsmetadataprocessor[4323:17849] Starting appintentsmetadataprocessor export
+2026-12-25 07:28:12.958 appintentsmetadataprocessor[4323:17849] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+CopySwiftLibs /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/DemoTests --scan-folder /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/Frameworks --scan-folder /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/PlugIns --scan-folder /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/SystemExtensions --scan-folder /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/Extensions --platform iphonesimulator --toolchain /var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v17.6.109.0.i6n7Im/Metal.xctoolchain --toolchain /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+AppIntentsSSUTraining (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/Info.plist --temp-dir-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/ssu --bundle-id com.quinnk.pocketdictate.demotests --product-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest --extracted-metadata-path /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/Metadata.appintents --metadata-file-list /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Intermediates.noindex/PocketDictate.build/Debug-iphonesimulator/DemoTests.build/DemoTests.DependencyMetadataFileList --source-file /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/Info.plist --archive-ssu-assets
+2026-12-25 07:28:13.014 appintentsnltrainingprocessor[4324:17852] Parsing options for appintentsnltrainingprocessor
+2026-12-25 07:28:13.014 appintentsnltrainingprocessor[4324:17852] Starting AppIntents SSU YAML Generation
+2026-12-25 07:28:13.014 appintentsnltrainingprocessor[4324:17852] No AppShortcuts found - Skipping.
+
+MkDir /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /bin/mkdir -p /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app
+
+CopyAndPreserveArchs /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/DemoTests-Runner (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/XCTRunner -output /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/DemoTests-Runner -extract arm64
+
+CopyPlistFile /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Info.plist /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copyPlist --validate --convert xml1 --macro-expansion WRAPPEDPRODUCTNAME DemoTests-Runner --macro-expansion WRAPPEDPRODUCTBUNDLEIDENTIFIER com.quinnk.pocketdictate.demotests.xctrunner --macro-expansion TESTPRODUCTNAME DemoTests --macro-expansion TESTPRODUCTBUNDLEIDENTIFIER com.quinnk.pocketdictate.demotests --copy-value UIDeviceFamily /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest/Info.plist --outdir /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app -- /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/Info.plist
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PkgInfo /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Xcode/Agents/XCTRunner.app/PkgInfo /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks/libXCTestSwiftSupport.dylib /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks/XCUnit.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCUnit.framework /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks
+
+Copy /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    builtin-RegisterExecutionPolicyException /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest
+
+Touch /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest (in target 'DemoTests' from project 'PocketDictate')
+    cd /Users/runner/work/pocket-dictate/pocket-dictate
+    /usr/bin/touch -c /Users/runner/work/pocket-dictate/pocket-dictate/dd/Build/Products/Debug-iphonesimulator/DemoTests-Runner.app/PlugIns/DemoTests.xctest
+
+** TEST BUILD SUCCEEDED **
+
